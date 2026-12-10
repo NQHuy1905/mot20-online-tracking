@@ -1,0 +1,19 @@
+# BoT-SORT with appearance ReID + camera motion compensation (GMC), for MOT20 pedestrians.
+# Same keys as ultralytics/ultralytics/cfg/trackers/botsort.yaml; only ReID/GMC switched on.
+
+tracker_type: botsort
+track_high_thresh: 0.25 # first-stage match threshold
+track_low_thresh: 0.1 # second-stage (low-score) match threshold
+new_track_thresh: 0.25 # min score to start a new track
+track_buffer: 60 # frames a lost track is kept alive
+match_thresh: 0.8 # association cost threshold
+fuse_score: True # fuse detection score into IoU cost
+
+# Camera motion compensation
+gmc_method: sparseOptFlow # sparseOptFlow | orb | sift | ecc | none
+
+# Appearance ReID (dedicated encoder, not detector features)
+proximity_thresh: 0.5 # min IoU for a track/det pair to be eligible for ReID
+appearance_thresh: 0.8 # min appearance similarity
+with_reid: True
+model: /home/huynq/research/interview/improve_MOT/weights/yolo26m-reid.onnx # ONNX ReID, runs on CUDA via onnxruntime-gpu
