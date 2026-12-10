@@ -1,0 +1,6 @@
+train: 4 sequences -> ['MOT20-01', 'MOT20-02', 'MOT20-03', 'MOT20-05']
+started MOT20-01 on GPU 4 (pid 3374595)
+started MOT20-02 on GPU 5 (pid 3374596)
+started MOT20-03 on GPU 6 (pid 3374598)
+started MOT20-05 on GPU 7 (pid 3374600)
+tracking failed for ['MOT20-03']; see /home/huynq/research/interview/improve_MOT/eval/trackers/mot_challenge/MOT20-train/ft-deepocsort/<seq>.log

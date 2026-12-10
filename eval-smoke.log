@@ -1,0 +1,60 @@
+train: 1 sequences -> ['MOT20-01']
+started MOT20-01 on GPU 6 (pid 4147975)
+
+CLEAR Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating smoke-01
+
+    MotChallenge2DBox.get_raw_seq_data(smoke-01, MOT20-01)                 0.5527 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.2119 sec
+    HOTA.eval_sequence()                                                   0.3119 sec
+    CLEAR.eval_sequence()                                                  0.0555 sec
+    Identity.eval_sequence()                                               0.0271 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(MOT20-01, smoke-01)                                      1.1650 sec
+
+All sequences for smoke-01 finished in 1.17 seconds
+
+HOTA: smoke-01-pedestrian          HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+MOT20-01                           45.072    46.144    45.195    50.52     70.594    48.921    74.94     78.435    47.482    61.258    70.861    43.408    
+COMBINED                           45.072    46.144    45.195    50.52     70.594    48.921    74.94     78.435    47.482    61.258    70.861    43.408    
+
+CLEAR: smoke-01-pedestrian         MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+MOT20-01                           51.912    75.313    52.773    62.169    86.871    32.432    55.405    12.162    36.565    12353     7517      1867      171       24        41        9         328       
+COMBINED                           51.912    75.313    52.773    62.169    86.871    32.432    55.405    12.162    36.565    12353     7517      1867      171       24        41        9         328       
+
+Identity: smoke-01-pedestrian      IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+MOT20-01                           55.5      47.609    66.526    9460      10410     4760      
+COMBINED                           55.5      47.609    66.526    9460      10410     4760      
+
+Count: smoke-01-pedestrian         Dets      GT_Dets   IDs       GT_IDs    
+MOT20-01                           14220     19870     205       74        
+COMBINED                           14220     19870     205       74        
+
+Timing analysis:
+MotChallenge2DBox.get_raw_seq_data                                     0.5527 sec
+MotChallenge2DBox.get_preprocessed_seq_data                            0.2119 sec
+HOTA.eval_sequence                                                     0.3119 sec
+CLEAR.eval_sequence                                                    0.0555 sec
+Identity.eval_sequence                                                 0.0271 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          1.1650 sec
+Evaluator.evaluate                                                     2.5825 sec
+
+          HOTA  DetA  AssA  MOTA  MOTP  IDF1   IDP   IDR  ID_switches  IDs_created  GT_IDs
+seq                                                                                       
+MOT20-01  0.45  0.46  0.45  0.52  0.75  0.56  0.67  0.48          171          205      74
+COMBINED  0.45  0.46  0.45  0.52  0.75  0.56  0.67  0.48          171          205      74
+
+unique IDs written by tracker (run-tracking.py count): {'MOT20-01': 206}

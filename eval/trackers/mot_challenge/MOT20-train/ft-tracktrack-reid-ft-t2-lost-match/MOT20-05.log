@@ -1,0 +1,19 @@
+Loading /home/huynq/research/interview/improve_MOT/runs/reid-finetune/holdout-MOT20-05/yolo26m-reid-448.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.26.0 with CUDAExecutionProvider
+[MOT20-05] frame 200  ids so far 312  2.207s/frame
+[MOT20-05] frame 400  ids so far 395  2.083s/frame
+[MOT20-05] frame 600  ids so far 471  2.065s/frame
+[MOT20-05] frame 800  ids so far 547  2.051s/frame
+[MOT20-05] frame 1000  ids so far 663  2.081s/frame
+[MOT20-05] frame 1200  ids so far 745  2.065s/frame
+[MOT20-05] frame 1400  ids so far 826  2.058s/frame
+[MOT20-05] frame 1600  ids so far 911  2.055s/frame
+[MOT20-05] frame 1800  ids so far 993  2.050s/frame
+[MOT20-05] frame 2000  ids so far 1062  2.011s/frame
+[MOT20-05] frame 2200  ids so far 1133  1.976s/frame
+[MOT20-05] frame 2400  ids so far 1202  1.941s/frame
+[MOT20-05] frame 2600  ids so far 1285  1.920s/frame
+[MOT20-05] frame 2800  ids so far 1378  1.916s/frame
+[MOT20-05] frame 3000  ids so far 1449  1.938s/frame
+[MOT20-05] frame 3200  ids so far 1517  1.928s/frame
+[MOT20-05] done {'seq': 'MOT20-05', 'frames': 3315, 'track_rows': 652225, 'unique_ids_created': 1558, 'seconds': 6331.1}

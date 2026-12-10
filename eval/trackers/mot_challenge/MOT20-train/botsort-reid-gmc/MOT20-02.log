@@ -1,0 +1,16 @@
+Loading /home/huynq/research/interview/improve_MOT/weights/yolo26m-reid.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.26.0 with CUDAExecutionProvider
+[MOT20-02] frame 200  ids so far 89  0.739s/frame
+[MOT20-02] frame 400  ids so far 125  0.734s/frame
+[MOT20-02] frame 600  ids so far 165  0.736s/frame
+[MOT20-02] frame 800  ids so far 217  0.707s/frame
+[MOT20-02] frame 1000  ids so far 287  0.692s/frame
+[MOT20-02] frame 1200  ids so far 349  0.699s/frame
+[MOT20-02] frame 1400  ids so far 389  0.694s/frame
+[MOT20-02] frame 1600  ids so far 443  0.690s/frame
+[MOT20-02] frame 1800  ids so far 524  0.683s/frame
+[MOT20-02] frame 2000  ids so far 606  0.681s/frame
+[MOT20-02] frame 2200  ids so far 697  0.681s/frame
+[MOT20-02] frame 2400  ids so far 770  0.678s/frame
+[MOT20-02] frame 2600  ids so far 842  0.680s/frame
+[MOT20-02] done {'seq': 'MOT20-02', 'frames': 2782, 'track_rows': 96892, 'unique_ids_created': 888, 'seconds': 1906.5}

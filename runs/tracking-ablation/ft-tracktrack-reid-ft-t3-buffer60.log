@@ -1,0 +1,6 @@
+train: 4 sequences -> ['MOT20-01', 'MOT20-02', 'MOT20-03', 'MOT20-05']
+started MOT20-01 on GPU 0 (pid 830342)
+started MOT20-02 on GPU 2 (pid 830343)
+started MOT20-03 on GPU 3 (pid 830344)
+started MOT20-05 on GPU 7 (pid 830345)
+tracking failed for ['MOT20-03']; see /home/huynq/research/interview/improve_MOT/eval/trackers/mot_challenge/MOT20-train/ft-tracktrack-reid-ft-t3-buffer60/<seq>.log

@@ -1,12 +1,26 @@
-# data, weights, run outputs: too large; see README ("Weights" and "Data")
+# data and weights: too large; see README ("Weights" and "Data")
 datasets/
 weights/
-runs/
-eval/
-*.log
+
+# runs/: keep logs, curves and settings; drop checkpoints and sample pictures
+runs/**/*.pt
+runs/**/*.pth
+runs/**/*.onnx
+runs/**/*.engine
+runs/**/*.npz
+runs/**/train_batch*.jpg
+runs/**/val_batch*.jpg
+runs/**/labels.jpg
+
+# eval/: keep only logs (results are in docs/results and the release)
+eval/**
+!eval/**/
+!eval/**/*.log
+
 # upstream clones pinned in the README
 ultralytics/
 TrackEval/
+
 # python / notebook
 *.pyc
 .ipynb_checkpoints/

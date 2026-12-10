@@ -1,0 +1,13 @@
+[MOT20-03] frame 200  ids so far 113  0.105s/frame
+[MOT20-03] frame 400  ids so far 159  0.092s/frame
+[MOT20-03] frame 600  ids so far 206  0.088s/frame
+[MOT20-03] frame 800  ids so far 256  0.087s/frame
+[MOT20-03] frame 1000  ids so far 313  0.086s/frame
+[MOT20-03] frame 1200  ids so far 387  0.085s/frame
+[MOT20-03] frame 1400  ids so far 462  0.085s/frame
+[MOT20-03] frame 1600  ids so far 537  0.085s/frame
+[MOT20-03] frame 1800  ids so far 621  0.086s/frame
+[MOT20-03] frame 2000  ids so far 710  0.086s/frame
+[MOT20-03] frame 2200  ids so far 830  0.087s/frame
+[MOT20-03] frame 2400  ids so far 935  0.088s/frame
+[MOT20-03] done {'seq': 'MOT20-03', 'frames': 2405, 'track_rows': 312888, 'unique_ids_created': 937, 'seconds': 212.3}

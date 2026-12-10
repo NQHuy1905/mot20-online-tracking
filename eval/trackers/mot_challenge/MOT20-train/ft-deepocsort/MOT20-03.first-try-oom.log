@@ -1,0 +1,57 @@
+Loading /home/huynq/research/interview/improve_MOT/weights/yolo26m-reid.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.26.0 with CUDAExecutionProvider
+[MOT20-03] frame 200  ids so far 161  0.752s/frame
+[MOT20-03] frame 400  ids so far 247  0.726s/frame
+[MOT20-03] frame 600  ids so far 345  0.713s/frame
+[MOT20-03] frame 800  ids so far 444  0.695s/frame
+[MOT20-03] frame 1000  ids so far 556  0.667s/frame
+[MOT20-03] frame 1200  ids so far 692  0.648s/frame
+[MOT20-03] frame 1400  ids so far 810  0.650s/frame
+[MOT20-03] frame 1600  ids so far 958  0.646s/frame
+[1;31m2026-12-08 02:20:38.248316531 [E:onnxruntime:, sequential_executor.cc:615 ExecuteKernel] Non-zero status code returned while running Conv node. Name:'/model.3/conv/Conv' Status Message: /onnxruntime_src/onnxruntime/core/framework/bfc_arena.cc:358 void* onnxruntime::BFCArena::AllocateRawInternal(size_t, bool, onnxruntime::Stream*) Failed to allocate memory for requested buffer of size 551485696
+[m
+Traceback (most recent call last):
+  File "/home/huynq/research/interview/improve_MOT/scripts/run-tracking.py", line 80, in <module>
+    main()
+  File "/home/huynq/research/interview/improve_MOT/scripts/run-tracking.py", line 39, in main
+    for frame_idx, r in enumerate(
+                        ^^^^^^^^^^
+  File "/home/huynq/anaconda3/envs/mot-ultra/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 61, in generator_context
+    response = gen.send(request)
+               ^^^^^^^^^^^^^^^^^
+  File "/home/huynq/research/interview/improve_MOT/ultralytics/ultralytics/engine/predictor.py", line 503, in stream_inference
+    self.run_callbacks("on_predict_postprocess_end")
+  File "/home/huynq/research/interview/improve_MOT/ultralytics/ultralytics/engine/predictor.py", line 714, in run_callbacks
+    callback(self)
+  File "/home/huynq/research/interview/improve_MOT/ultralytics/ultralytics/trackers/track.py", line 133, in on_predict_postprocess_end
+    tracks = tracker.update(det, result.orig_img, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/huynq/research/interview/improve_MOT/ultralytics/ultralytics/trackers/byte_tracker.py", line 295, in update
+    detections = self.init_track(results_high, self._input_for(img, feats, mask_high))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/huynq/research/interview/improve_MOT/ultralytics/ultralytics/trackers/deep_oc_sort.py", line 211, in init_track
+    features = self.encoder(img, bboxes)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/huynq/anaconda3/envs/mot-ultra/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/huynq/research/interview/improve_MOT/ultralytics/ultralytics/trackers/utils/reid.py", line 124, in __call__
+    feats = self.model(batch)
+            ^^^^^^^^^^^^^^^^^
+  File "/home/huynq/anaconda3/envs/mot-ultra/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/huynq/anaconda3/envs/mot-ultra/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/huynq/research/interview/improve_MOT/ultralytics/ultralytics/nn/autobackend.py", line 352, in forward
+    y = self.backend.forward(im, **forward_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/huynq/research/interview/improve_MOT/ultralytics/ultralytics/nn/backends/onnx.py", line 361, in forward
+    return self.session.run(self.output_names, {self.session.get_inputs()[0].name: im.cpu().numpy()})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/huynq/anaconda3/envs/mot-ultra/lib/python3.12/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py", line 322, in run
+    return self._sess.run(output_names, input_feed, run_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+onnxruntime.capi.onnxruntime_pybind11_state.RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Conv node. Name:'/model.3/conv/Conv' Status Message: /onnxruntime_src/onnxruntime/core/framework/bfc_arena.cc:358 void* onnxruntime::BFCArena::AllocateRawInternal(size_t, bool, onnxruntime::Stream*) Failed to allocate memory for requested buffer of size 551485696
+

@@ -1,0 +1,99 @@
+train: 4 sequences -> ['MOT20-01', 'MOT20-02', 'MOT20-03', 'MOT20-05']
+started MOT20-01 on GPU 0 (pid 466221)
+started MOT20-02 on GPU 2 (pid 466222)
+started MOT20-03 on GPU 3 (pid 466224)
+started MOT20-05 on GPU 7 (pid 466226)
+
+CLEAR Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 4 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating ft-tracktrack-reid-ft-t1-reid-weight
+
+    MotChallenge2DBox.get_raw_seq_data(ft-tracktrack-reid-ft-t1-reid-weight, MOT20-01) 0.3182 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1330 sec
+    HOTA.eval_sequence()                                                   0.2392 sec
+    CLEAR.eval_sequence()                                                  0.0531 sec
+    Identity.eval_sequence()                                               0.0180 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(MOT20-01, ft-tracktrack-reid-ft-t1-reid-weight)          0.7676 sec
+    MotChallenge2DBox.get_raw_seq_data(ft-tracktrack-reid-ft-t1-reid-weight, MOT20-02) 3.1407 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                1.0497 sec
+    HOTA.eval_sequence()                                                   1.6283 sec
+    CLEAR.eval_sequence()                                                  0.2892 sec
+    Identity.eval_sequence()                                               0.1757 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(MOT20-02, ft-tracktrack-reid-ft-t1-reid-weight)          6.3133 sec
+    MotChallenge2DBox.get_raw_seq_data(ft-tracktrack-reid-ft-t1-reid-weight, MOT20-03) 7.5138 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                1.8864 sec
+    HOTA.eval_sequence()                                                   4.3751 sec
+    CLEAR.eval_sequence()                                                  1.2642 sec
+    Identity.eval_sequence()                                               2.5283 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(MOT20-03, ft-tracktrack-reid-ft-t1-reid-weight)          17.6152 sec
+    MotChallenge2DBox.get_raw_seq_data(ft-tracktrack-reid-ft-t1-reid-weight, MOT20-05) 20.2970 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                4.8274 sec
+    HOTA.eval_sequence()                                                   12.0864 sec
+    CLEAR.eval_sequence()                                                  1.9229 sec
+    Identity.eval_sequence()                                               15.9597 sec
+    Count.eval_sequence()                                                  0.0000 sec
+4 eval_sequence(MOT20-05, ft-tracktrack-reid-ft-t1-reid-weight)          55.1448 sec
+
+All sequences for ft-tracktrack-reid-ft-t1-reid-weight finished in 79.84 seconds
+
+HOTA: ft-tracktrack-reid-ft-t1-reid-weight-pedestrianHOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+MOT20-01                           69.819    69.551    70.311    75.203    82.965    74.25     85.595    86.932    72.704    81.755    84.471    69.059    
+MOT20-02                           57.164    63.116    51.988    68.308    80.634    58.926    73.21     85.166    59.578    68.877    82.277    56.67     
+MOT20-03                           66        66.056    66.008    72.323    76.339    70.679    78.292    82.012    69.077    84.853    78.569    66.669    
+MOT20-05                           63.089    66.73     59.756    71.562    79.94     64.328    78.47     83.504    65.391    78.735    80.281    63.209    
+COMBINED                           63.375    66.06     60.951    71.392    79.038    65.899    78.193    83.365    65.957    79.304    80.119    63.537    
+
+CLEAR: ft-tracktrack-reid-ft-t1-reid-weight-pedestrianMOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+MOT20-01                           80.574    85.55     80.871    85.757    94.609    78.378    18.919    2.7027    68.182    17040     2830      971       59        58        14        2         183       
+MOT20-02                           76.264    83.309    76.613    80.663    95.218    69.63     27.778    2.5926    62.801    124820    29922     6268      539       188       75        7         1651      
+MOT20-03                           83.664    79.364    83.831    89.285    94.243    73.362    20.94     5.698     65.239    280051    33607     17108     524       515       147       40        2563      
+MOT20-05                           82.597    81.286    82.802    86.161    96.248    71.514    22.07     6.4157    66.473    556895    89449     21707     1326      836       258       75        6752      
+COMBINED                           81.993    81.068    82.209    86.268    95.506    72.099    22.302    5.5982    65.661    978806    155808    46054     2448      1597      494       124       11149     
+
+Identity: ft-tracktrack-reid-ft-t1-reid-weight-pedestrianIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+MOT20-01                           82.727    78.858    86.997    15669     4201      2342      
+MOT20-02                           67.715    62.54     73.824    96775     57967     34313     
+MOT20-03                           86.658    84.379    89.063    264660    48998     32499     
+MOT20-05                           78.783    74.654    83.395    482523    163821    96079     
+COMBINED                           79.614    75.764    83.878    859627    274987    165233    
+
+Count: ft-tracktrack-reid-ft-t1-reid-weight-pedestrianDets      GT_Dets   IDs       GT_IDs    
+MOT20-01                           18011     19870     102       74        
+MOT20-02                           131088    154742    476       270       
+MOT20-03                           297159    313658    860       702       
+MOT20-05                           578602    646344    1742      1169      
+COMBINED                           1024860   1134614   3180      2215      
+
+Timing analysis:
+MotChallenge2DBox.get_raw_seq_data                                     31.2697 sec
+MotChallenge2DBox.get_preprocessed_seq_data                            7.8965 sec
+HOTA.eval_sequence                                                     18.3290 sec
+CLEAR.eval_sequence                                                    3.5295 sec
+Identity.eval_sequence                                                 18.6818 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          79.8410 sec
+Evaluator.evaluate                                                     81.0377 sec
+
+           HOTA   DetA   AssA   MOTA   MOTP   IDF1    IDP    IDR  ID_switches  IDs_created  GT_IDs
+seq                                                                                               
+MOT20-01  69.82  69.55  70.31  80.57  85.55  82.73  87.00  78.86           59          102      74
+MOT20-02  57.16  63.12  51.99  76.26  83.31  67.72  73.82  62.54          539          476     270
+MOT20-03  66.00  66.06  66.01  83.66  79.36  86.66  89.06  84.38          524          860     702
+MOT20-05  63.09  66.73  59.76  82.60  81.29  78.78  83.39  74.65         1326         1742    1169
+COMBINED  63.37  66.06  60.95  81.99  81.07  79.61  83.88  75.76         2448         3180    2215
+
+unique IDs written by tracker (run-tracking.py count): {'MOT20-02': 479, 'MOT20-05': 1774, 'MOT20-03': 872, 'MOT20-01': 105}

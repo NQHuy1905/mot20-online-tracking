@@ -1,0 +1,99 @@
+train: 4 sequences -> ['MOT20-01', 'MOT20-02', 'MOT20-03', 'MOT20-05']
+started MOT20-01 on GPU 6 (pid 4164986)
+started MOT20-02 on GPU 4 (pid 4164987)
+started MOT20-03 on GPU 2 (pid 4164988)
+started MOT20-05 on GPU 1 (pid 4164989)
+
+CLEAR Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 4 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating botsort-reid-gmc
+
+    MotChallenge2DBox.get_raw_seq_data(botsort-reid-gmc, MOT20-01)         0.5336 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.2227 sec
+    HOTA.eval_sequence()                                                   0.3153 sec
+    CLEAR.eval_sequence()                                                  0.0468 sec
+    Identity.eval_sequence()                                               0.0149 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(MOT20-01, botsort-reid-gmc)                              1.1382 sec
+    MotChallenge2DBox.get_raw_seq_data(botsort-reid-gmc, MOT20-02)         3.7149 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                1.4748 sec
+    HOTA.eval_sequence()                                                   2.4198 sec
+    CLEAR.eval_sequence()                                                  0.3997 sec
+    Identity.eval_sequence()                                               1.8023 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(MOT20-02, botsort-reid-gmc)                              9.8687 sec
+    MotChallenge2DBox.get_raw_seq_data(botsort-reid-gmc, MOT20-03)         7.7489 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                2.0623 sec
+    HOTA.eval_sequence()                                                   3.7189 sec
+    CLEAR.eval_sequence()                                                  0.5658 sec
+    Identity.eval_sequence()                                               3.7318 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(MOT20-03, botsort-reid-gmc)                              17.8588 sec
+    MotChallenge2DBox.get_raw_seq_data(botsort-reid-gmc, MOT20-05)         13.1972 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                2.8184 sec
+    HOTA.eval_sequence()                                                   6.1824 sec
+    CLEAR.eval_sequence()                                                  0.8727 sec
+    Identity.eval_sequence()                                               19.1002 sec
+    Count.eval_sequence()                                                  0.0000 sec
+4 eval_sequence(MOT20-05, botsort-reid-gmc)                              42.2646 sec
+
+All sequences for botsort-reid-gmc finished in 71.13 seconds
+
+HOTA: botsort-reid-gmc-pedestrian  HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+MOT20-01                           45.072    46.144    45.195    50.52     70.594    48.921    74.94     78.435    47.482    61.258    70.861    43.408    
+MOT20-02                           38.662    40.85     37.162    43.786    73.148    39.981    76.975    79.604    40.201    51.27     73.228    37.544    
+MOT20-03                           34.87     32.381    37.733    33.838    69.353    39.608    73.747    75.61     35.703    49.977    69.407    34.688    
+MOT20-05                           21.003    19.276    23.039    19.671    76.528    23.688    80.556    79.841    21.245    26.935    75.415    20.313    
+COMBINED                           29.093    26.433    32.396    27.416    73.018    34.115    78.308    78.3      29.696    39.137    72.643    28.43     
+
+CLEAR: botsort-reid-gmc-pedestrian MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+MOT20-01                           51.912    75.313    52.773    62.169    86.871    32.432    55.405    12.162    36.565    12353     7517      1867      171       24        41        9         328       
+MOT20-02                           47.208    76.526    47.683    53.771    89.829    26.667    62.593    10.741    34.586    83206     71536     9421      734       72        169       29        1619      
+MOT20-03                           42.562    70.748    42.678    45.735    93.735    13.39     51.567    35.043    29.184    143450    170208    9588      362       94        362       246       1625      
+MOT20-05                           23.907    76.455    24.044    24.874    96.77     2.1386    32.506    65.355    18.05     160771    485573    5366      886       25        380       764       2039      
+COMBINED                           32.732    74.386    32.922    35.235    93.84     9.7065    42.98     47.314    23.707    399780    734834    26242     2153      215       952       1048      5611      
+
+Identity: botsort-reid-gmc-pedestrianIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+MOT20-01                           55.5      47.609    66.526    9460      10410     4760      
+MOT20-02                           48.686    38.914    65.01     60217     94525     32410     
+MOT20-03                           52.885    39.344    80.638    123407    190251    29631     
+MOT20-05                           27.222    17.109    66.563    110585    535759    55552     
+COMBINED                           38.916    26.764    71.28     303669    830945    122353    
+
+Count: botsort-reid-gmc-pedestrian Dets      GT_Dets   IDs       GT_IDs    
+MOT20-01                           14220     19870     205       74        
+MOT20-02                           92627     154742    883       270       
+MOT20-03                           153038    313658    921       702       
+MOT20-05                           166137    646344    1487      1169      
+COMBINED                           426022    1134614   3496      2215      
+
+Timing analysis:
+MotChallenge2DBox.get_raw_seq_data                                     25.1946 sec
+MotChallenge2DBox.get_preprocessed_seq_data                            6.5782 sec
+HOTA.eval_sequence                                                     12.6364 sec
+CLEAR.eval_sequence                                                    1.8849 sec
+Identity.eval_sequence                                                 24.6492 sec
+Count.eval_sequence                                                    0.0001 sec
+eval_sequence                                                          71.1303 sec
+Evaluator.evaluate                                                     72.5531 sec
+
+           HOTA   DetA   AssA   MOTA   MOTP   IDF1    IDP    IDR  ID_switches  IDs_created  GT_IDs
+seq                                                                                               
+MOT20-01  45.07  46.14  45.19  51.91  75.31  55.50  66.53  47.61          171          205      74
+MOT20-02  38.66  40.85  37.16  47.21  76.53  48.69  65.01  38.91          734          883     270
+MOT20-03  34.87  32.38  37.73  42.56  70.75  52.89  80.64  39.34          362          921     702
+MOT20-05  21.00  19.28  23.04  23.91  76.45  27.22  66.56  17.11          886         1487    1169
+COMBINED  29.09  26.43  32.40  32.73  74.39  38.92  71.28  26.76         2153         3496    2215
+
+unique IDs written by tracker (run-tracking.py count): {'MOT20-02': 888, 'MOT20-05': 1558, 'MOT20-03': 931, 'MOT20-01': 206}

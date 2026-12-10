@@ -1,0 +1,7 @@
+Loading /home/huynq/research/interview/improve_MOT/runs/reid-finetune-occ/holdout-MOT20-05/yolo26m-reid-448.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.26.0 with CUDAExecutionProvider
+[MOT20-05 1] 200/829
+[MOT20-05 1] 400/829
+[MOT20-05 1] 600/829
+[MOT20-05 1] 800/829
+[MOT20-05 1] done

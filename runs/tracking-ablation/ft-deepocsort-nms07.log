@@ -1,0 +1,99 @@
+train: 4 sequences -> ['MOT20-01', 'MOT20-02', 'MOT20-03', 'MOT20-05']
+started MOT20-01 on GPU 4 (pid 3708780)
+started MOT20-02 on GPU 5 (pid 3708781)
+started MOT20-03 on GPU 6 (pid 3708782)
+started MOT20-05 on GPU 7 (pid 3708783)
+
+CLEAR Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 4 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating ft-deepocsort-nms07
+
+    MotChallenge2DBox.get_raw_seq_data(ft-deepocsort-nms07, MOT20-01)      0.3566 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1340 sec
+    HOTA.eval_sequence()                                                   0.2465 sec
+    CLEAR.eval_sequence()                                                  0.0350 sec
+    Identity.eval_sequence()                                               0.0119 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(MOT20-01, ft-deepocsort-nms07)                           0.7868 sec
+    MotChallenge2DBox.get_raw_seq_data(ft-deepocsort-nms07, MOT20-02)      2.8427 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                1.1042 sec
+    HOTA.eval_sequence()                                                   1.5731 sec
+    CLEAR.eval_sequence()                                                  0.2955 sec
+    Identity.eval_sequence()                                               0.3792 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(MOT20-02, ft-deepocsort-nms07)                           6.2196 sec
+    MotChallenge2DBox.get_raw_seq_data(ft-deepocsort-nms07, MOT20-03)      6.7449 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                1.9874 sec
+    HOTA.eval_sequence()                                                   3.9412 sec
+    CLEAR.eval_sequence()                                                  0.8501 sec
+    Identity.eval_sequence()                                               5.4028 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(MOT20-03, ft-deepocsort-nms07)                           18.9464 sec
+    MotChallenge2DBox.get_raw_seq_data(ft-deepocsort-nms07, MOT20-05)      17.8215 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                4.9035 sec
+    HOTA.eval_sequence()                                                   11.2746 sec
+    CLEAR.eval_sequence()                                                  2.2514 sec
+    Identity.eval_sequence()                                               45.6407 sec
+    Count.eval_sequence()                                                  0.0000 sec
+4 eval_sequence(MOT20-05, ft-deepocsort-nms07)                           81.9458 sec
+
+All sequences for ft-deepocsort-nms07 finished in 107.90 seconds
+
+HOTA: ft-deepocsort-nms07-pedestrianHOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+MOT20-01                           67.775    70.679    65.189    77.982    80.859    73.118    78.544    86.465    71.289    80.016    83.991    67.206    
+MOT20-02                           53.637    62.403    46.413    71.656    74.823    53.082    69.519    84.422    57.628    65.201    80.899    52.747    
+MOT20-03                           60.944    61.383    60.589    73.214    68.624    66.975    73.104    80.845    66.59     81.064    76.303    61.854    
+MOT20-05                           57.286    65.595    50.197    75.026    73.89     55.946    71.455    82.561    61.364    72.977    78.413    57.224    
+COMBINED                           58.177    64.007    53.075    74.117    72.604    59.201    72.104    82.405    62.708    74.515    78.234    58.296    
+
+CLEAR: ft-deepocsort-nms07-pedestrianMOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+MOT20-01                           82.219    84.973    82.572    89.507    92.809    87.838    9.4595    2.7027    68.769    17785     2085      1378      70        65        7         2         120       
+MOT20-02                           73.915    82.388    74.485    85.126    88.889    79.259    19.63     1.1111    58.923    131725    23017     16466     881       214       53        3         1497      
+MOT20-03                           75.604    78.112    75.924    91.306    85.582    79.915    16.239    3.8462    55.619    286389    27269     48247     1004      561       114       27        2135      
+MOT20-05                           81.026    80.213    81.528    91.533    90.147    84.089    12.831    3.0796    62.915    591615    54729     64664     3244      983       150       36        4684      
+COMBINED                           78.578    79.989    79.036    90.561    88.711    82.302    14.628    3.07      60.456    1027514   107100    130755    5199      1823      324       68        8436      
+
+Identity: ft-deepocsort-nms07-pedestrianIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+MOT20-01                           79.399    77.987    80.864    15496     4374      3667      
+MOT20-02                           61.207    59.911    62.56     92708     62034     55483     
+MOT20-03                           79.881    82.553    77.378    258933    54725     75703     
+MOT20-05                           68.621    69.148    68.102    446936    199408    209343    
+COMBINED                           71.009    71.749    70.284    814073    320541    344196    
+
+Count: ft-deepocsort-nms07-pedestrianDets      GT_Dets   IDs       GT_IDs    
+MOT20-01                           19163     19870     117       74        
+MOT20-02                           148191    154742    811       270       
+MOT20-03                           334636    313658    1810      702       
+MOT20-05                           656279    646344    3950      1169      
+COMBINED                           1158269   1134614   6688      2215      
+
+Timing analysis:
+MotChallenge2DBox.get_raw_seq_data                                     27.7657 sec
+MotChallenge2DBox.get_preprocessed_seq_data                            8.1291 sec
+HOTA.eval_sequence                                                     17.0355 sec
+CLEAR.eval_sequence                                                    3.4320 sec
+Identity.eval_sequence                                                 51.4346 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          107.8986 sec
+Evaluator.evaluate                                                     108.6365 sec
+
+           HOTA   DetA   AssA   MOTA   MOTP   IDF1    IDP    IDR  ID_switches  IDs_created  GT_IDs
+seq                                                                                               
+MOT20-01  67.77  70.68  65.19  82.22  84.97  79.40  80.86  77.99           70          117      74
+MOT20-02  53.64  62.40  46.41  73.92  82.39  61.21  62.56  59.91          881          811     270
+MOT20-03  60.94  61.38  60.59  75.60  78.11  79.88  77.38  82.55         1004         1810     702
+MOT20-05  57.29  65.60  50.20  81.03  80.21  68.62  68.10  69.15         3244         3950    1169
+COMBINED  58.18  64.01  53.08  78.58  79.99  71.01  70.28  71.75         5199         6688    2215
+
+unique IDs written by tracker (run-tracking.py count): {'MOT20-02': 823, 'MOT20-05': 4008, 'MOT20-03': 1827, 'MOT20-01': 120}

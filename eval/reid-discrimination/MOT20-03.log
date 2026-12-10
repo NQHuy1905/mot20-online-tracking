@@ -1,0 +1,5 @@
+Loading /home/huynq/research/interview/improve_MOT/weights/yolo26m-reid.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.26.0 with CUDAExecutionProvider
+MOT20-03 224x224 (tracker now): done
+MOT20-03 448x448: done
+MOT20-03 448x224: done

@@ -1,0 +1,3 @@
+[MOT20-01] frame 200  ids so far 81  0.100s/frame
+[MOT20-01] frame 400  ids so far 117  0.080s/frame
+[MOT20-01] done {'seq': 'MOT20-01', 'frames': 429, 'track_rows': 19953, 'unique_ids_created': 123, 'seconds': 33.5}

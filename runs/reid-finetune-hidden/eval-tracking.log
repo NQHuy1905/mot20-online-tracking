@@ -1,0 +1,99 @@
+train: 4 sequences -> ['MOT20-01', 'MOT20-02', 'MOT20-03', 'MOT20-05']
+started MOT20-01 on GPU 0 (pid 1229259)
+started MOT20-02 on GPU 1 (pid 1229260)
+started MOT20-03 on GPU 2 (pid 1229261)
+started MOT20-05 on GPU 3 (pid 1229262)
+
+CLEAR Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+METRICS              : ['HOTA', 'CLEAR', 'Identity'] 
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 4 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating ft-tracktrack-reid-hidden
+
+    MotChallenge2DBox.get_raw_seq_data(ft-tracktrack-reid-hidden, MOT20-01) 0.2707 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.1235 sec
+    HOTA.eval_sequence()                                                   0.1844 sec
+    CLEAR.eval_sequence()                                                  0.0330 sec
+    Identity.eval_sequence()                                               0.0099 sec
+    Count.eval_sequence()                                                  0.0000 sec
+1 eval_sequence(MOT20-01, ft-tracktrack-reid-hidden)                     0.6240 sec
+    MotChallenge2DBox.get_raw_seq_data(ft-tracktrack-reid-hidden, MOT20-02) 2.2516 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                0.9046 sec
+    HOTA.eval_sequence()                                                   1.3191 sec
+    CLEAR.eval_sequence()                                                  0.2451 sec
+    Identity.eval_sequence()                                               0.1425 sec
+    Count.eval_sequence()                                                  0.0000 sec
+2 eval_sequence(MOT20-02, ft-tracktrack-reid-hidden)                     4.8864 sec
+    MotChallenge2DBox.get_raw_seq_data(ft-tracktrack-reid-hidden, MOT20-03) 5.9107 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                1.6648 sec
+    HOTA.eval_sequence()                                                   2.8787 sec
+    CLEAR.eval_sequence()                                                  0.7224 sec
+    Identity.eval_sequence()                                               0.9570 sec
+    Count.eval_sequence()                                                  0.0000 sec
+3 eval_sequence(MOT20-03, ft-tracktrack-reid-hidden)                     12.1567 sec
+    MotChallenge2DBox.get_raw_seq_data(ft-tracktrack-reid-hidden, MOT20-05) 15.0572 sec
+    MotChallenge2DBox.get_preprocessed_seq_data(pedestrian)                3.9134 sec
+    HOTA.eval_sequence()                                                   7.4410 sec
+    CLEAR.eval_sequence()                                                  1.7739 sec
+    Identity.eval_sequence()                                               7.3613 sec
+    Count.eval_sequence()                                                  0.0000 sec
+4 eval_sequence(MOT20-05, ft-tracktrack-reid-hidden)                     35.5818 sec
+
+All sequences for ft-tracktrack-reid-hidden finished in 53.25 seconds
+
+HOTA: ft-tracktrack-reid-hidden-pedestrianHOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
+MOT20-01                           70.552    69.832    71.488    75.452    83.06     76.479    84.918    86.982    73.433    82.563    84.656    69.895    
+MOT20-02                           57.84     62.891    53.416    68.356    80.202    60.195    73.53     85.172    60.412    69.66     82.277    57.314    
+MOT20-03                           65.852    65.842    65.926    72.398    75.976    70.689    77.916    82.025    69.069    84.517    78.606    66.436    
+MOT20-05                           64.103    66.837    61.577    71.298    80.49     65.984    79.177    83.624    66.256    79.766    80.565    64.264    
+COMBINED                           64        66.03     62.18     71.274    79.177    67.061    78.523    83.438    66.563    79.892    80.293    64.148    
+
+CLEAR: ft-tracktrack-reid-hidden-pedestrianMOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+MOT20-01                           80.71     85.574    80.996    85.918    94.582    78.378    18.919    2.7027    68.315    17072     2798      978       57        58        14        2         171       
+MOT20-02                           75.873    83.327    76.202    80.716    94.704    70.741    26.667    2.5926    62.415    124901    29841     6985      509       191       72        7         1628      
+MOT20-03                           83.107    79.379    83.283    89.287    93.7      73.789    20.655    5.5556    64.695    280055    33603     18831     552       518       145       39        2603      
+MOT20-05                           82.681    81.366    82.849    85.714    96.765    69.033    24.722    6.2447    66.709    554010    92334     18521     1087      807       289       73        6649      
+COMBINED                           81.836    81.121    82.03     86.024    95.563    71.061    23.476    5.4628    65.595    976038    158576    45315     2205      1574      520       121       11051     
+
+Identity: ft-tracktrack-reid-hidden-pedestrianIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+MOT20-01                           84.209    80.352    88.454    15966     3904      2084      
+MOT20-02                           68.472    63.415    74.405    98130     56612     33756     
+MOT20-03                           86.647    84.607    88.789    265377    48281     33509     
+MOT20-05                           80.62     76.016    85.816    491326    155018    81205     
+COMBINED                           80.78     76.748    85.259    870799    263815    150554    
+
+Count: ft-tracktrack-reid-hidden-pedestrianDets      GT_Dets   IDs       GT_IDs    
+MOT20-01                           18050     19870     93        74        
+MOT20-02                           131886    154742    458       270       
+MOT20-03                           298886    313658    838       702       
+MOT20-05                           572531    646344    1646      1169      
+COMBINED                           1021353   1134614   3035      2215      
+
+Timing analysis:
+MotChallenge2DBox.get_raw_seq_data                                     23.4902 sec
+MotChallenge2DBox.get_preprocessed_seq_data                            6.6062 sec
+HOTA.eval_sequence                                                     11.8232 sec
+CLEAR.eval_sequence                                                    2.7745 sec
+Identity.eval_sequence                                                 8.4707 sec
+Count.eval_sequence                                                    0.0000 sec
+eval_sequence                                                          53.2490 sec
+Evaluator.evaluate                                                     54.0146 sec
+
+           HOTA   DetA   AssA   MOTA   MOTP   IDF1    IDP    IDR  ID_switches  IDs_created  GT_IDs
+seq                                                                                               
+MOT20-01  70.55  69.83  71.49  80.71  85.57  84.21  88.45  80.35           57           93      74
+MOT20-02  57.84  62.89  53.42  75.87  83.33  68.47  74.41  63.42          509          458     270
+MOT20-03  65.85  65.84  65.93  83.11  79.38  86.65  88.79  84.61          552          838     702
+MOT20-05  64.10  66.84  61.58  82.68  81.37  80.62  85.82  76.02         1087         1646    1169
+COMBINED  64.00  66.03  62.18  81.84  81.12  80.78  85.26  76.75         2205         3035    2215
+
+unique IDs written by tracker (run-tracking.py count): {'MOT20-02': 461, 'MOT20-05': 1673, 'MOT20-03': 848, 'MOT20-01': 96}
